@@ -1,0 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+module mosaic_test
+
+export function mosaicSmoke(): bool {
+    return indentationValid(4 as usize) && nestingValid(5 as usize) && keyLengthValid(20 as usize) && scalarLengthValid(4096 as usize) && sequenceLengthValid(32 as usize)
+}
