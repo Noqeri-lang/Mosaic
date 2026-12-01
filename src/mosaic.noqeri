@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+module mosaic
+
+export function indentationValid(spaces: usize): bool { return spaces <= 256 as usize }
+export function nestingValid(depth: usize): bool { return depth <= 64 as usize }
+export function keyLengthValid(length: usize): bool { return length > 0 as usize && length <= 256 as usize }
+export function scalarLengthValid(length: usize): bool { return length <= 16777216 as usize }
+export function sequenceLengthValid(length: usize): bool { return length <= 1048576 as usize }
